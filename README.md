@@ -4,6 +4,12 @@ This code prepares antibody–antigen structures, checks which substitutions wer
 
 The benchmark asks two different questions. Within a dataset, do predicted scores rank variants in the same order as quantitative measurements? Within the same antibody–antigen system, do variants with weak or unresolved binding tend to receive lower scores than those with quantitative measurements? The second comparison does **not** assume that every quantitatively measured variant binds strongly.
 
+## License
+
+The [AMAb Academic Research and Teaching License](LICENSE) allows eligible users at public or nonprofit universities, colleges and research institutes to use and modify the original code for noncommercial academic research, teaching and independent verification of published findings. Commercial use, including internal company research, requires separate written permission from the copyright holders.
+
+This license covers the original AMAb code, tests and accompanying software documentation. It does not cover datasets, study metadata (including `complexes.csv`), structures, predictions, model weights or third-party software. Those materials remain subject to their own terms.
+
 ## Start here
 
 The study used 28 datasets and 27 distinct Protein Data Bank (PDB) entries. Two datasets share a PDB deposit but not necessarily the same parental antibody. Keep the dataset identifier, not just the PDB code, when joining files.
@@ -91,4 +97,4 @@ The first command produces per-dataset tables, unweighted means and sample stand
 
 This portable revision keeps the archived analysis rules and adds stricter input checks. It is not a claim that the automatic pipeline alone made all curation decisions. Validation used 28 reviewed references, 81,357 retained records, 50 offline tests and a comparison with the archived study tables. The optional FoldX scorer was checked against archived commands and output fields, not by running a new copy of FoldX. The statistical checks do not validate biological accuracy or reproduce training.
 
-No manuscript, individual measurements, coordinates, score banks, private paths, access credentials, model weights or third-party programs are included. Downloading this repository alone is not enough to run the complete study. The original instruments, model installations and cluster submission scripts are outside this code release. No license has been selected for this code. Third-party materials remain subject to their own terms.
+No manuscript, individual measurements, coordinates, score banks, private paths, access credentials, model weights or third-party programs are included. Downloading this repository alone is not enough to run the complete study. The original instruments, model installations and cluster submission scripts are outside this code release.

@@ -1,0 +1,39 @@
+# AMAb Academic Research and Teaching License
+
+Copyright © 2026 Wuyan Han, Hao Fan, and Chinese Institutes for Medical Research (CIMR).
+
+For uses outside this license, obtain separate written permission from the copyright holders.
+
+## 1. What this license covers
+
+“Software” means the original AMAb source code, tests and accompanying software documentation in this release, to the extent that the copyright holders named above (“Licensor”) have the right to license them. This license does not cover the manuscript, datasets, study metadata, experimental measurements, structures, predictions, model weights or third-party software. Obtain those materials and any necessary permissions separately.
+
+## 2. Who may use the Software
+
+An eligible institution is a public or nonprofit university, college or research institute that conducts academic research or teaching. An eligible user is a student, researcher, instructor or staff member acting for such an institution in that academic role. A company is not an eligible institution. A person who also works for a company may not rely on an academic affiliation to use the Software for that company.
+
+## 3. Permitted uses
+
+The Licensor grants eligible institutions and their eligible users a nonexclusive, worldwide, royalty-free, nontransferable license to download, install, run, copy and modify the Software solely for noncommercial academic research, teaching and independent verification of published findings.
+
+You may share copies and modifications internally with other eligible users at the same institution for these purposes. Retain this license and all applicable copyright and attribution notices. Clearly identify modified files and the changes you made. Direct external collaborators to the original repository to obtain their own copies under these terms.
+
+You may present and publish your own research results, including in journals that charge publication or subscription fees. This provision does not grant permission to publish restricted inputs, third-party materials or copies of the Software. Please cite AMAb and identify the version used so that others can reproduce your analysis.
+
+## 4. Uses requiring separate written permission
+
+This license does not authorize:
+
+- Use by or on behalf of a commercial entity, including internal research, evaluation, model training, product development or drug discovery, even if no fee is charged.
+- Paid consulting, contract research for a company, or projects in which an industry sponsor directs the work, receives proprietary deliverables or obtains preferential commercial rights to the results.
+- Selling, sublicensing, externally redistributing or offering the Software or a modified version as a hosted service.
+
+A donation or unrestricted grant alone does not make independently directed academic research commercial if the sponsor receives no special access, control or commercial rights. For other uses, contact the Licensor before proceeding. The same limits apply to the original AMAb code in any modified version.
+
+## 5. Other rights and conditions
+
+This license does not restrict rights that applicable law or separate agreements independently provide, including rights to view and fork a public repository under GitHub’s terms. No patent or trademark license is expressly granted. The Licensor reserves all rights not granted here.
+
+If you breach these terms, your permissions under this license end. Stop using the Software under this license unless the Licensor reinstates your permissions in writing.
+
+The Software is provided as is, without warranties of accuracy, fitness for a particular purpose, merchantability or noninfringement. To the extent permitted by law, the Licensor and contributors are not liable for damages arising from use of the Software. These limitations do not exclude liability that cannot legally be excluded.
